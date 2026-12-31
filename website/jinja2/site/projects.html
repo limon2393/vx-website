@@ -1,0 +1,8 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}Projects | VX Services Limited{% endblock %}
+{% block description %}Interiors, security systems, construction and catering projects by VX Services Limited in Bangladesh.{% endblock %}
+{% block content %}
+<div class="wrap page-head"><h1>Projects</h1><p class="lead">Interiors, security systems, construction and food services for companies in Bangladesh.</p>
+<fieldset class="filter"><legend class="vh">Show projects by type</legend><label><input type="radio" name="cat" value="" checked><span>All</span></label>{% for c in cats %}<label><input type="radio" name="cat" value="{{ c.id }}"><span>{{ c.name }}</span></label>{% endfor %}</fieldset></div>
+<div class="wrap projs projs-page">{% for p in projects %}{{ x.project(p) }}{% endfor %}</div>
+{% endblock %}

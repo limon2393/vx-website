@@ -1,0 +1,34 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}VX Services Limited: a single touch point for your building services{% endblock %}
+{% block content %}
+<section class="hero"><div class="wrap hero-in">
+  <div class="hero-text">
+    <h1>A single touch point for your building services</h1>
+    <p class="lead">We design, build and manage workplaces across Bangladesh. You deal with one contract and one team, from the first drawing to daily upkeep.</p>
+    <p class="acts"><a class="btn" href="{{ route('contact') }}">Request a quote</a><a class="link" href="{{ route('projects') }}">See our projects</a></p>
+  </div>
+  <div class="hero-3d">
+    <div class="scene scene-building" data-scene="building" tabindex="0" role="group" aria-label="3D model of GP House in Dhaka. Drag, or use the arrow keys, to turn it. Plus and minus zoom."><img src="{{ asset('site/models/gp-house.webp') }}" alt="GP House in Dhaka: two wings with brick ends, sloping roofs with solar panels, and a glass hall between them" width="1100" height="760">
+      <p class="scene-hint">Drag to turn the building</p>
+      <div class="scene-tools">{% for m, l, d in [('left','Turn left','M14 5l-7 7 7 7'),('right','Turn right','M10 5l7 7-7 7'),('in','Zoom in','M12 5v14M5 12h14'),('out','Zoom out','M5 12h14')] %}<button type="button" data-move="{{ m }}" aria-label="{{ l }}" title="{{ l }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ d }}"/></svg></button>{% endfor %}<button type="button" class="scene-hold" aria-pressed="false" aria-label="Stop the building turning"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-stop" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.500l10 6.500-10 6.500z"/></svg></button><button type="button" class="scene-reset" data-move="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v5h5M5.500 10a7.500 7.500 0 1 1-1 5"/></svg>Reset</button></div>
+    </div>
+    <div class="systems">
+      <fieldset class="sys-list"><legend>See each system in the building</legend>
+      {% for key, label, slug, text in systems %}<label><input type="radio" name="system" value="{{ key }}"><span>{{ label }}</span></label>{% endfor %}</fieldset>
+      <div class="sys-text" aria-live="polite"><p data-for="all">Pick a system above and the building shows you where it works.</p>{% for key, label, slug, text in systems %}<p data-for="{{ key }}" hidden>{{ text }} <a class="link" href="{{ route('product', slug) }}">{{ label }} products</a></p>{% endfor %}</div>
+    </div>
+  </div>
+</div></section>
+<section class="wrap trust" aria-labelledby="t1"><h2 id="t1" class="small-h">Companies we have worked with</h2>{{ x.clients(client) }}</section>
+<section class="how"><div class="wrap">
+  <div class="head"><h2>Design, build and manage under one contract</h2><p>The people who draw your space also build it and look after it. Changes are handled by one team, so nobody passes the problem along.</p></div>
+  <ol class="stages">{% for g, verb in groups %}<li><img class="stage-pic" src="{{ asset('site/models/stage-' ~ verb|lower ~ '.webp') }}" alt="{{ ['A building as a line drawing with its dimensions','The same building under construction, with scaffolding and a crane','The same building finished, lit and in use'][loop.index0] }}" width="880" height="742" loading="lazy"><h3>{{ verb }}</h3><p>{{ g.summary }}</p><ul>{% for s in g.top %}<li>{{ s.name }}</li>{% endfor %}</ul><a class="link" href="{{ g.get_absolute_url() }}">All {{ g.name|lower }} services</a></li>{% endfor %}</ol>
+</div></section>
+{% if catering %}<section class="wrap block feature"><div class="feature-pic"><img src="{{ img(catering.image) }}" alt="A corporate kitchen with cooking range, ovens and serving counter" loading="lazy"></div>
+  <div><h2>{{ catering.name }}</h2><p class="lead">{{ catering.summary }}</p><p>We run the GP House and Hameem Group cafeterias, with Bangla, continental and fast food menus, a salad station, sweets and hot drinks.</p><p class="acts"><a class="btn" href="{{ route('contact') }}?about={{ catering.name|urlencode }}">Ask about catering</a><a class="link" href="{{ route('service', catering.slug) }}">See the full service</a></p></div></section>{% endif %}
+<section class="wrap block"><div class="head"><h2>Products we supply, install and maintain</h2><p>Open any product to turn it around in 3D.</p></div>
+  <div class="prods">{% for p in products %}{{ x.product(p) }}{% endfor %}</div><p class="after"><a class="link" href="{{ route('products') }}">See all products</a></p></section>
+<section class="wrap block"><div class="head"><h2>Recent work</h2><p>From one lounge at GP House to a thousand tower sites.</p></div>
+  <div class="projs projs-home">{% for p in projects %}{{ x.project(p, loop.first) }}{% endfor %}</div><p class="after"><a class="link" href="{{ route('projects') }}">See all projects</a></p></section>
+{% endblock %}
+{% block js %}<script src="{{ asset('site/scene.js') }}" defer></script>{% endblock %}

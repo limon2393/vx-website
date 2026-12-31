@@ -1,0 +1,6 @@
+{% macro model(p, live=False) %}{% if p.model_3d %}<img src="{{ asset('site/models/' ~ p.model_3d ~ '.webp') }}" alt="{{ '' if live else '3D drawing of ' ~ p.name|lower }}" width="900" height="700"{% if not live %} loading="lazy"{% endif %}>{% elif p.image %}<img src="{{ img(p.image) }}" alt="{{ p.name }}" loading="lazy">{% endif %}{% endmacro %}
+{% macro product(p) %}<a class="prod" href="{{ route('product', p.slug) }}"><span class="prod-pic">{{ model(p) }}</span><span class="prod-name">{{ p.name }}</span><span class="prod-line">{{ p.summary }}</span></a>{% endmacro %}
+{% macro project(p, big=False) %}<a class="proj{{ ' proj-big' if big }}" href="{{ route('project', p.slug) }}" data-cat="{{ p.category_id or '' }}">
+<span class="proj-pic">{% if p.first_image %}<img src="{{ img(p.first_image) }}" alt="" loading="lazy">{% else %}<span class="proj-fig"><b>{{ p.figure or p.title }}</b>{% if p.figure %}<span>{{ p.figure_label }}</span>{% endif %}</span>{% endif %}</span>
+<span class="proj-name">{{ p.title }}</span><span class="proj-line">{{ p.summary }}</span></a>{% endmacro %}
+{% macro clients(list) %}<ul class="clients">{% for c in list %}<li><img src="{{ img(c.image) }}" alt="{{ c.name }}" loading="lazy"></li>{% endfor %}</ul>{% endmacro %}

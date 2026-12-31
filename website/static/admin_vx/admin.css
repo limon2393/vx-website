@@ -1,0 +1,7 @@
+:root,html[data-theme="light"]{--primary:#902D79;--secondary:#2b2b33;--accent:#fff;--header-bg:#fff;--header-color:#444;--header-link-color:#902D79;--header-branding-color:#902D79;--breadcrumbs-bg:#902D79;--breadcrumbs-link-color:#fff;--link-fg:#7a2166;--link-hover-color:#4f1442;--button-bg:#902D79;--button-hover-bg:#74215f;--default-button-bg:#74215f;--default-button-hover-bg:#4f1442;--object-tools-bg:#902D79}
+#header{border-bottom:3px solid #902D79}#site-name a{display:flex;align-items:center;gap:12px}
+.vx-card{max-width:520px;margin:20px auto;padding:20px 26px;border:1px solid var(--hairline-color);border-radius:8px;font-size:15px}
+.vx-card ol{padding-left:20px}.vx-card pre{font-size:18px;line-height:1.7;background:var(--darkened-bg);padding:12px 18px}.vx-card input[name=token]{font-size:22px;letter-spacing:4px;width:170px}.vx-card code{word-break:break-all}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--link-fg:#e59ad2;--link-hover-color:#f5c9ea}}
+html[data-theme="dark"]{--link-fg:#e59ad2;--link-hover-color:#f5c9ea;--primary:#902D79;--button-bg:#902D79;--button-hover-bg:#a83c8f;--default-button-bg:#a83c8f;--header-bg:#fff;--header-color:#444;--header-link-color:#902D79}
+.vx-card input[type=password],.vx-card input[type=submit]{display:block;margin-top:6px}.vx-card input[type=password]{width:100%;max-width:340px}

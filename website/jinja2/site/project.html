@@ -1,0 +1,9 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}{{ p.title }} | VX Services Limited{% endblock %}{% block description %}{{ p.summary }}{% endblock %}
+{% block content %}
+<div class="wrap page-head"><p class="crumb"><a href="{{ route('projects') }}">Projects</a>{% if p.category %} / {{ p.category.name }}{% endif %}</p><h1>{{ p.title }}</h1><p class="lead">{{ p.summary }}</p></div>
+{% if p.first_image %}<div class="wrap"><div class="wide{{ ' wide-small' if p.first_image.width < 900 }}"><img src="{{ img(p.first_image) }}" alt="{{ p.title }}"></div></div>{% endif %}
+<div class="wrap duo duo-proj"><dl class="spec">{% for k, v in [('Client', p.client_name), ('Location', p.location), ('Year', p.year), ('Project lead', p.project_leader)] if v %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}{% if p.figure %}<div class="spec-fig"><dt>{{ p.figure_label }}</dt><dd>{{ p.figure }}</dd></div>{% endif %}</dl><div class="prose">{{ p.description|rich }}</div></div>
+{% if products %}<section class="wrap block"><div class="head"><h2>Products used</h2></div><div class="prods">{% for q in products %}{{ x.product(q) }}{% endfor %}</div></section>{% endif %}
+<section class="wrap block"><div class="head"><h2>More projects</h2></div><div class="projs">{% for q in more %}{{ x.project(q) }}{% endfor %}</div></section>
+{% endblock %}

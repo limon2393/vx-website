@@ -1,0 +1,28 @@
+"""Old web addresses and where they live now, so old links and Google results keep working."""
+SERVICES = {'Access-Control-System': 'access-control',
+ 'Administration-And-Support': 'administration-and-support',
+ 'Air-Condition-System': 'air-conditioning-systems',
+ 'Architectural-Design': 'architectural-and-exterior-design',
+ 'Building-Automation-Design': 'building-automation-design',
+ 'Building-Management-System': 'building-management-system',
+ 'Building-Repair-24/7': 'building-repair-247',
+ 'CCTV-&-Access-Controll': 'cctv-and-ip-cameras',
+ 'Catering-And-Hospitality': 'catering-and-hospitality',
+ 'Construction-&-Civil-Works': 'construction-and-civil-works',
+ 'Electrical-Design': 'electrical-design',
+ 'Electrical-Maintenance': 'electrical-maintenance',
+ 'Energy-Management': 'energy-management',
+ 'Fire-Protection-&-Detection': 'fire-protection-and-detection',
+ 'Interior-Design': 'interior-design',
+ 'Light-&-Luminaries': 'lights-and-luminaires',
+ 'Mechanical-Maintenance': 'mechanical-maintenance',
+ 'Office-&-Kitchen-Equipment': 'office-gym-and-kitchen-equipment',
+ 'Parking-Management': 'parking-management',
+ 'Plumbing-Design': 'plumbing-design',
+ 'Power-Systems': 'power-systems',
+ 'Property-Inspection': 'property-inspection',
+ 'Security-System': 'security-systems',
+ 'Surveillance-Design': 'surveillance-design',
+ 'Ventilation-Design': 'ventilation-design'}
+GROUPS = {'Design-Consultancy': 'design-consultancy', 'Facility-Management': 'facility-management', 'Solution-&-Deployment': 'solutions-and-deployment'}
+HOME = {16: 'interior-design', 17: 'mechanical-maintenance', 19: 'lights-and-luminaires', 20: 'fire-protection-and-detection', 22: 'cctv-and-ip-cameras'}

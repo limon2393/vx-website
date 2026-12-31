@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}VX Services Limited{% endblock %}</title>
+<meta name="description" content="{% block description %}VX Services designs, builds and manages workplaces in Bangladesh: interiors, security, building systems, facility management and catering.{% endblock %}">
+<meta name="google-site-verification" content="SeBTDbZ_1FTglwVNyHK-Zqp5n-CEUnZ0r_hNNS_TEXA">
+{% if preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:site_name" content="VX Services Limited">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{{ asset('image/Favicon-01.png') }}" type="image/png">
+<link rel="stylesheet" href="{{ asset('site/site.css') }}">
+{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="strip"><div class="wrap strip-in">
+    <p>EN ISO 9001:2015</p>
+    <div class="quick">
+      <a href="tel:+8801799887788" aria-label="Call VX Services on +880 1799 887788"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg><b>+880 1799 887788</b></a>
+      <a href="mailto:info@vxlimited.com" aria-label="Email info@vxlimited.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v.4l-10 6.3L2 7.4V7a2 2 0 0 1 2-2zm-2 4.7 9.5 6a1 1 0 0 0 1 0l9.5-6V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/></svg><b>info@vxlimited.com</b></a>
+      <a href="https://www.facebook.com/vxlimited" target="_blank" rel="noopener" aria-label="VX Services on Facebook, opens a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.9h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.6V3.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.1V10H7.6v3.1h2.7V21z"/></svg><b>Facebook</b></a>
+      <a href="https://www.linkedin.com/company/vx-servises-limited" target="_blank" rel="noopener" aria-label="VX Services on LinkedIn, opens a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 9h3.4v11H4.2zM5.9 3.6a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM9.8 9H13v1.5h.1c.5-.9 1.6-1.8 3.2-1.8 3.4 0 4.1 2.2 4.1 5.2V20H17v-5.400c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800V20H9.800z"/></svg><b>LinkedIn</b></a>
+    </div>
+  </div></div>
+  <div class="wrap top-in">
+    <a class="logo" href="{{ route('index') }}"><img src="{{ asset('image/vx-mark.svg') }}" width="517" height="136" alt=""><span>VX Services Limited</span><span class="vh">, home</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      {% for name, label in [('index','Home'),('services','Our services'),('products','Products'),('projects','Projects'),('about','About us')] %}
+      {% set u = route(name) %}<a href="{{ u }}"{% if (u == '/' and path == '/') or (u != '/' and ('/' ~ path).startswith(u)) or (name == 'projects' and path.startswith('project/')) %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+      <a class="btn btn-small" href="{{ route('contact') }}">Contact us</a>
+    </nav>
+  </div>
+</header>
+{% if messages or errors %}<div class="wrap notes" role="status">
+{% for m in messages %}<p class="note note-{{ m.level_tag }}">{{ m.message }}</p>{% endfor %}
+{% for e in errors %}<p class="note note-error">{{ e }}</p>{% endfor %}
+</div>{% endif %}
+<main id="main">{% block content %}{% endblock %}</main>
+{% block band %}
+<section class="band"><div class="wrap band-in">
+  <div><h2>Tell us about your building</h2><p>One call reaches design, engineering, security and catering. We will arrange a site visit.</p></div>
+  <div class="band-act"><a class="tel" href="tel:+8801799887788">+880 1799 887788</a><a class="btn btn-white" href="{{ route('contact') }}">Request a quote</a></div>
+</div></section>
+{% endblock %}
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><p class="foot-name">VX Services Limited</p><p>KA-5/2, Adept NR Complex, 7th floor<br>Bashundhara Road, Dhaka 1229<br>Bangladesh</p></div>
+    <div><h2>Talk to us</h2><p><a href="tel:+8801799887788">+880 1799 887788</a><br><a href="mailto:info@vxlimited.com">info@vxlimited.com</a><br>Saturday to Thursday, 9 am to 5 pm</p></div>
+    <nav aria-label="Services"><h2>Services</h2><p>{% for g in menu %}<a href="{{ g.get_absolute_url() }}">{{ g.name }}</a><br>{% endfor %}<a href="{{ route('products') }}">Products</a></p></nav>
+    <nav aria-label="Company"><h2>Company</h2><p><a href="{{ route('projects') }}">Projects</a><br><a href="{{ route('about') }}">About us</a><br><a href="{{ route('contact') }}">Contact us</a></p></nav>
+  </div>
+  <div class="foot-end"><p>© {{ year }} VX Services Limited. EN ISO 9001:2015.</p><p><a href="https://www.facebook.com/vxlimited" target="_blank" rel="noopener">Facebook</a> <a href="https://www.linkedin.com/company/vx-servises-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+</div></footer>
+<script src="{{ asset('site/site.js') }}" defer></script>
+{% block js %}{% endblock %}
+</body>
+</html>

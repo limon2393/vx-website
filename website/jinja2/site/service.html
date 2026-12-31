@@ -1,0 +1,8 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}{{ s.name }} | VX Services Limited{% endblock %}{% block description %}{{ s.summary }}{% endblock %}
+{% block content %}
+<div class="wrap page-head"><p class="crumb"><a href="{{ route('services') }}">Our services</a> / <a href="{{ s.service.get_absolute_url() }}">{{ s.service.name }}</a></p><h1>{{ s.name }}</h1><p class="lead">{{ s.summary }}</p></div>
+<div class="wrap duo">{% if s.image %}<div class="duo-pic"><img src="{{ img(s.image) }}" alt=""></div>{% endif %}<div class="prose">{{ s.description|rich }}<p class="acts"><a class="btn" href="{{ route('contact') }}?about={{ s.name|urlencode }}">Ask about this service</a></p></div></div>
+{% if work %}<section class="wrap block"><div class="head"><h2>Where we do this today</h2></div><div class="projs">{% for p in work %}{{ x.project(p) }}{% endfor %}</div></section>{% endif %}
+{% if products %}<section class="wrap block"><div class="head"><h2>Related products</h2></div><div class="prods">{% for p in products %}{{ x.product(p) }}{% endfor %}</div></section>{% endif %}
+{% endblock %}

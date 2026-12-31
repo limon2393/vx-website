@@ -1,0 +1,13 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}{{ p.name }} | VX Services Limited{% endblock %}{% block description %}{{ p.summary }}{% endblock %}
+{% block content %}
+<div class="wrap item">
+  <div class="item-view">{% if p.model_3d %}<div class="scene scene-product" data-scene="product" data-model="{{ p.model_3d }}" tabindex="0" role="img" aria-label="3D model of {{ p.name|lower }}. Drag, or use the arrow keys, to turn it.">{{ x.model(p, True) }}</div><p class="hint">Drag to turn it around. This is an illustration; the actual model and brand may look different.</p>{% else %}{{ x.model(p) }}{% endif %}</div>
+  <div class="item-text"><p class="crumb"><a href="{{ route('products') }}">Products</a> / {{ p.group }}</p><h1>{{ p.name }}</h1><p class="lead">{{ p.summary }}</p><div class="prose">{{ p.description|rich }}</div>
+  <p class="acts"><a class="btn" href="{{ route('contact') }}?about={{ p.name|urlencode }}">Ask for a price</a>{% if p.service and p.service.description %}<a class="link" href="{{ route('service', p.service.slug) }}">About our {{ p.service.name|replace('CCTV','cctv')|lower|replace('cctv','CCTV') }} service</a>{% endif %}</p></div>
+</div>
+<div class="wrap facts">{% if p.features %}<section><h2>What it does</h2><ul>{% for f in p.features.splitlines() if f.strip() %}<li>{{ f }}</li>{% endfor %}</ul></section>{% endif %}{% if p.uses %}<section><h2>Where it is used</h2><ul>{% for f in p.uses.splitlines() if f.strip() %}<li>{{ f }}</li>{% endfor %}</ul></section>{% endif %}</div>
+{% if used %}<section class="wrap block"><div class="head"><h2>Where we have installed it</h2></div><div class="projs">{% for q in used %}{{ x.project(q) }}{% endfor %}</div></section>{% endif %}
+<section class="wrap block"><div class="head"><h2>More products</h2></div><div class="prods">{% for q in more %}{{ x.product(q) }}{% endfor %}</div></section>
+{% endblock %}
+{% block js %}<script src="{{ asset('site/scene.js') }}" defer></script>{% endblock %}

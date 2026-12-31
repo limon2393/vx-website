@@ -1,0 +1,12 @@
+# Server settings, secret key, database, logs: never in GitHub
+private/
+staticfiles/
+tmp/
+stderr.log
+.env
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/

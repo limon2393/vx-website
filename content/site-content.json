@@ -1,0 +1,1752 @@
+[
+{
+ "model": "website.category",
+ "pk": 19,
+ "fields": {
+  "slug": "Building",
+  "name": "Building"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 20,
+ "fields": {
+  "slug": "Furniture",
+  "name": "Furniture"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 21,
+ "fields": {
+  "slug": "Interior-Design",
+  "name": "Interior Design"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 22,
+ "fields": {
+  "slug": "Design",
+  "name": "Design"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 23,
+ "fields": {
+  "slug": "Surveillance-&-security",
+  "name": "Surveillance & security"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 24,
+ "fields": {
+  "slug": "Design-and-Contraction",
+  "name": "Design and Contraction"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 25,
+ "fields": {
+  "slug": "Lighting-&-Electrical-Service",
+  "name": "Lighting & Electrical Service"
+ }
+},
+{
+ "model": "website.category",
+ "pk": 26,
+ "fields": {
+  "slug": "Interior-Design-&-Implementation",
+  "name": "Interior Design & Implementation"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 13,
+ "fields": {
+  "slug": "Dhaka",
+  "name": "Dhaka"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 14,
+ "fields": {
+  "slug": "Cumilla",
+  "name": "Cumilla"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 15,
+ "fields": {
+  "slug": "Chittagong",
+  "name": "Chittagong"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 16,
+ "fields": {
+  "slug": "Furniture",
+  "name": "Furniture"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 17,
+ "fields": {
+  "slug": "Building",
+  "name": "Building"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 18,
+ "fields": {
+  "slug": "Design",
+  "name": "Design"
+ }
+},
+{
+ "model": "website.tag",
+ "pk": 19,
+ "fields": {
+  "slug": "Surveillance-&-security",
+  "name": "Surveillance & security"
+ }
+},
+{
+ "model": "website.post",
+ "pk": 8,
+ "fields": {
+  "slug": "Interior-Design-&-Implementation",
+  "title": "Interior Design & Implementation",
+  "category": 19,
+  "image": "post/cc1803e148514542b35cd30d7e4285cc.jpg",
+  "description": "",
+  "published": false,
+  "created_at": "2019-06-30T11:32:47Z",
+  "tags": [
+   13,
+   17,
+   18
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 9,
+ "fields": {
+  "slug": "Lighting-&-Electrical-Service",
+  "title": "Lighting & Electrical Service",
+  "category": 19,
+  "image": "post/4908c3a6c2584ecd803e83da3f9779dc.jpg",
+  "description": "",
+  "published": false,
+  "created_at": "2019-06-30T11:34:17Z",
+  "tags": [
+   13,
+   14,
+   16,
+   17,
+   18
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 10,
+ "fields": {
+  "slug": "Surveillance-&-security",
+  "title": "Surveillance & security",
+  "category": 19,
+  "image": "post/0eb440fbf0db4bfdadf81094a4780405.jpg",
+  "description": "<p>VX carry all the popular office automation, security and surveillance systems like automatic access control, metal detector, baggage scanner, locks, security cameras, fire detection and protection, under vehicle scanning systems etc. We provide complete life safety and property solutions including security systems integration including access control for the buildings need high level of protection. Our security work includes design, supply and installation of simple cameras to intrusion detection systems with touch-screen controls that open, close and monitor doors in detention facilities. EDITED-IN-BROWSER</p>",
+  "published": true,
+  "created_at": "2019-06-30T11:34:59Z",
+  "tags": [
+   15,
+   16,
+   17,
+   19
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 11,
+ "fields": {
+  "slug": "Design-and-Contraction",
+  "title": "Design and Contraction",
+  "category": 19,
+  "image": "post/4cad0b13f22a4221ad463817cfddc4ff.jpg",
+  "description": "Mechanical, electrical, plumbing, and HVAC systems are an integral part of any design project. VX's professional MEP engineers will ensure that your building's high-performance systems are safe for occupants, easy to maintain, and cost-effective. VX offers a range of design, consulting and sustainability services for MEP systems associated with all types of buildings. We support you during the conceptual and detailed design of all MEP systems for new and modified buildings; as well as supervise the implementation of our designs and carry out acceptance tests upon completion.",
+  "published": true,
+  "created_at": "2019-06-30T11:35:32Z",
+  "tags": [
+   13,
+   16,
+   17,
+   18,
+   19
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 12,
+ "fields": {
+  "slug": "Electrical-Service",
+  "title": "Electrical Service",
+  "category": 25,
+  "image": "post/024c01c6edae4b2299fc0b311078a250.jpg",
+  "description": "VX is serving for a wide variety of stylish new lighting solution and electrical services for all your home and commercial project requirements with quality lighting solutions from a trusted resource in the process of creating unique lighting experiences and environments.",
+  "published": true,
+  "created_at": "2019-06-30T11:36:18Z",
+  "tags": [
+   13,
+   16,
+   17,
+   18,
+   19
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 13,
+ "fields": {
+  "slug": "Access-Control-System",
+  "title": "Access Control System",
+  "category": 23,
+  "image": "post/c5ef430d9ee44bf090b03f7ddacc5fb0.jpg",
+  "description": "<p>The&nbsp;<strong>Access Control System</strong>&nbsp;is an electronic system&nbsp;which utilises electronic keys to release door locks. The reader on the door is powered and controlled&nbsp;via the&nbsp;control&nbsp;unit.</p>\n\n<p>VX Services Limited provides <strong>Access Control System</strong> (ACS) which includes identification and authorization, access permission, time attendance and many more features. Access Control System prevents access to unauthorized area and people as well as it gives a structural control to the company management.</p>\n\n<p>Our service products are easy to install and make the management of any building very simple. The software is intuitive and comes with a range of features that move beyond the basics of locking or unlocking a door. Currently VX is collaborating with Paxton (UK) and&nbsp;ZKTech&nbsp;(China) which are leading access control system provider in the world.<br>\n<br>\nFollowing are the benefits of having Access Control Service from VX Services Ltd.<br>\n<br>\n- PC based system<br>\n- Event reporting<br>\n- Custom API, based on customer requirement<br>\n- Unlimited user with unlimited door<br>\n- Attendance system<br>\n<br>\nThese are only the key features. Besides we are providing ACS based on the customer needs.</p>",
+  "published": true,
+  "created_at": "2020-11-19T02:36:34Z",
+  "tags": [
+   13,
+   17,
+   19
+  ]
+ }
+},
+{
+ "model": "website.post",
+ "pk": 14,
+ "fields": {
+  "slug": "Why-VRF-could-be-the-HVAC-Solution-for-Your-Building",
+  "title": "Why VRF could be the HVAC Solution for Your Building",
+  "category": 19,
+  "image": "post/42b678849c9f4eb490d5fdd544602069.png",
+  "description": "<p><strong>Variable refrigerant flow (VRF)</strong> is the ideal<strong> HVAC</strong> technology for facilities that need an energy-efficient solution. Unlike other options, VRF systems can produce 30-40% energy savings, which is significant when 50% of a building’s energy usage comes from its HVAC system.</p>\n\n<p>VRF saves energy because of the way it operates. Essentially, VRF is a ductless system that distributes refrigerant to different zones through refrigerant piping.VRF can control the amount of refrigerant flowing to each zone at all times to ensure total comfort and energy efficiency.&nbsp;</p>\n\n<p>Applications where zoning is required will most benefit from a VRF system; however, there are many things to consider when deciding if VRF is the proper solution for your building.</p>",
+  "published": true,
+  "created_at": "2021-01-12T00:15:42Z",
+  "tags": [
+   17
+  ]
+ }
+},
+{
+ "model": "website.homeservice",
+ "pk": 16,
+ "fields": {
+  "title": "Interior Design & Implementation",
+  "description": "Commercial, Residential and Corporate interior Design, Construction &amp; Solution.",
+  "image": "homeservice/a32e828229174a4398ccf992079a91d4.jpg",
+  "projects": 10,
+  "published": true
+ }
+},
+{
+ "model": "website.homeservice",
+ "pk": 17,
+ "fields": {
+  "title": "Electro Mechanical Solution",
+  "description": "Power generation, power distribution, HVAC, Vertical transportation, Plumbing, water systems, Sewage treatment.",
+  "image": "homeservice/f609278b7acc4e9f822a65de04ecc0e3.jpg",
+  "projects": 5,
+  "published": true
+ }
+},
+{
+ "model": "website.homeservice",
+ "pk": 19,
+ "fields": {
+  "title": "Lighting & Electrical",
+  "description": "<p>VX is serving for a wide variety of stylish new lighting solution and electrical services for all your home and commercial project requirements with quality lighting solutions from a trusted resou</p>",
+  "image": "homeservice/32ebe17ef5914fda856f22a70548bd85.jpg",
+  "projects": 3,
+  "published": true
+ }
+},
+{
+ "model": "website.homeservice",
+ "pk": 20,
+ "fields": {
+  "title": "Fire Detection",
+  "description": "<p>VX has footprints all across the country, This means hassle free access to our services, fast turnaround and delivery, and confidence we can deliver.</p>\n\n<p>Fire detection system is one of our key services.</p>",
+  "image": "homeservice/035d36110b384bfcbde7f9a5f97143f5.jpg",
+  "projects": 3,
+  "published": true
+ }
+},
+{
+ "model": "website.homeservice",
+ "pk": 22,
+ "fields": {
+  "title": "Surveillance & Security",
+  "description": "<p>VX carry all the popular office automation, security and surveillance systems like automatic access control, metal detector, baggage scanner, locks, security cameras, fire detection and protection</p>",
+  "image": "homeservice/d664b388913d42e0aabbf38459dbf592.jpg",
+  "projects": 4,
+  "published": true
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 1,
+ "fields": {
+  "order": 1,
+  "name": "Comprehensive Approach",
+  "text": "",
+  "image": "",
+  "parent": 16
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 2,
+ "fields": {
+  "order": 1,
+  "name": "Safety First",
+  "text": "",
+  "image": "",
+  "parent": 17
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 3,
+ "fields": {
+  "order": 1,
+  "name": "Make it cost effective",
+  "text": "<p>Our product offering with ranges from budget driven fixtures to signature custom fixtures, provides the broadcast offering of fixtures and state-of-the-art electrical and lightening technology. We</p>",
+  "image": "",
+  "parent": 19
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 4,
+ "fields": {
+  "order": 1,
+  "name": "Know Safety, No Pain",
+  "text": "",
+  "image": "",
+  "parent": 20
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 5,
+ "fields": {
+  "order": 1,
+  "name": "Security is the Key",
+  "text": "<p>We provide complete life safety and property solutions including security systems integration including access control for the buildings need high level of protection. Our security work includes d</p>",
+  "image": "",
+  "parent": 22
+ }
+},
+{
+ "model": "website.homeservicestep",
+ "pk": 6,
+ "fields": {
+  "order": 2,
+  "name": "Feel Safer",
+  "text": "<p>VX is popular in providing surveillance system along with full maintenance. Currently VX is providing CCTV monitoring system all around Bangladesh. Grameenphone itself is our one of the biggest client for this service. VX is always happy to make client</p>",
+  "image": "",
+  "parent": 22
+ }
+},
+{
+ "model": "website.service",
+ "pk": 8,
+ "fields": {
+  "slug": "design-consultancy",
+  "name": "Design consultancy",
+  "summary": "Our architects and engineers plan the space and every system inside it, then supervise the work on site."
+ }
+},
+{
+ "model": "website.service",
+ "pk": 9,
+ "fields": {
+  "slug": "facility-management",
+  "name": "Facility management",
+  "summary": "We look after the building day to day: engineering, security, cleaning support, food and the people who keep it running."
+ }
+},
+{
+ "model": "website.service",
+ "pk": 10,
+ "fields": {
+  "slug": "solutions-and-deployment",
+  "name": "Solutions and deployment",
+  "summary": "We supply, install and commission the equipment, and stay responsible for it afterwards."
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 15,
+ "fields": {
+  "slug": "architectural-and-exterior-design",
+  "service": 8,
+  "name": "Architectural and exterior design",
+  "summary": "Building form, facades and site layout for offices, residences, hotels, showrooms and banks.",
+  "description": "<p>We design the outside of the building to suit how it will be used and where it stands. Our team works on corporate offices, residences, restaurants, hotels, showrooms and banks.</p><p>We manage the work from the first plan through design, installation and handover, so one team answers for the result.</p>",
+  "image": "subservice/8fc9544a8a7541d6b54e8dba3ead87d6.jpg",
+  "projects": 19,
+  "order": 10,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 16,
+ "fields": {
+  "slug": "interior-design",
+  "service": 8,
+  "name": "Interior design",
+  "summary": "Workplace, retail and hospitality interiors, from space planning to furniture and fit-out.",
+  "description": "<p>We plan the space around the people who use it. That covers corporate and residential interiors, restaurants, hotels, showrooms and banks.</p><p>Our work includes space planning, office furniture, finishes, lighting and fit-out. We manage everything from planning and design to installation.</p>",
+  "image": "subservice/f707b367c6f948fe90eb78bd11162ad8.jpg",
+  "projects": 12,
+  "order": 20,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 17,
+ "fields": {
+  "slug": "electrical-design",
+  "service": 8,
+  "name": "Electrical design",
+  "summary": "Electrical engineering and commissioning for new and existing buildings of any size.",
+  "description": "<p>We provide electrical design engineering and commissioning for buildings of any size. Complex systems have to be engineered and tested properly before they are safe to use.</p><p>We support new buildings and upgrades to existing ones, and design systems that are safe for occupants, easy to maintain and cost-effective.</p>",
+  "image": "subservice/0f8d0752c608438cbc39e21d547f23e4.jpg",
+  "projects": 4,
+  "order": 30,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 23,
+ "fields": {
+  "slug": "surveillance-design",
+  "service": 8,
+  "name": "Surveillance design",
+  "summary": "Camera, access and intrusion systems planned around your building and its risks.",
+  "description": "<p>We plan complete security systems: cameras, access control, metal detectors, baggage scanners, locks, fire detection and under-vehicle scanning.</p><p>The work covers design, supply and installation, from a few cameras to intrusion detection with touch-screen control of doors.</p>",
+  "image": "subservice/7094acc92df3467aabdc53b3ab7ee084.jpg",
+  "projects": 18,
+  "order": 60,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 25,
+ "fields": {
+  "slug": "electrical-maintenance",
+  "service": 9,
+  "name": "Electrical maintenance",
+  "summary": "Planned checks and repairs for panels, wiring, lighting and backup power.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 20,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 26,
+ "fields": {
+  "slug": "mechanical-maintenance",
+  "service": 9,
+  "name": "Mechanical maintenance",
+  "summary": "Heating, cooling, ventilation, pumps, lifts and escalators kept in working order.",
+  "description": "<p>We maintain air-conditioning, ventilation and related systems, along with other moving parts of the building such as lifts and escalators.</p><p>We help you set performance benchmarks, then manage the equipment to meet them, so the building stays safe, compliant and productive.</p>",
+  "image": "subservice/f0c5d42840914f1a859e7eb52aaf7fd4.jpg",
+  "projects": 6,
+  "order": 30,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 27,
+ "fields": {
+  "slug": "building-repair-247",
+  "service": 9,
+  "name": "Building repair, 24/7",
+  "summary": "A repair team you can call at any hour.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 40,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 28,
+ "fields": {
+  "slug": "property-inspection",
+  "service": 9,
+  "name": "Property inspection",
+  "summary": "Regular condition checks, with clear reports on what needs attention.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 50,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 29,
+ "fields": {
+  "slug": "building-management-system",
+  "service": 9,
+  "name": "Building management system",
+  "summary": "Central monitoring of the equipment that keeps the building running.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 10,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 31,
+ "fields": {
+  "slug": "energy-management",
+  "service": 9,
+  "name": "Energy management",
+  "summary": "Track energy use and find where it can be reduced.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 60,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 32,
+ "fields": {
+  "slug": "administration-and-support",
+  "service": 9,
+  "name": "Administration and support",
+  "summary": "Front office, logistics and support staff for your workplace.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 90,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 33,
+ "fields": {
+  "slug": "catering-and-hospitality",
+  "service": 9,
+  "name": "Catering and hospitality",
+  "summary": "Corporate cafeterias that serve breakfast, lunch and afternoon snacks to over 1,600 people a day.",
+  "description": "<p>VX runs corporate food services for large companies, from the kitchen to the serving counter. Our cafeterias are:</p><ul><li>GP House cafeteria</li><li>Hameem Group cafeteria</li></ul><p>Every day we serve over 1,600 people across three meals: breakfast, lunch and afternoon snacks.</p><h3>On the menu</h3><ul><li>Corporate lunch menus</li><li>Traditional and homestyle Bangla meals</li><li>Continental and foreign cuisines</li><li>Popular fast food</li><li>Salad station</li><li>Premium yogurt and sweets</li><li>Snacks and finger foods</li><li>Soft drinks, juices and hot beverages</li></ul><h3>What you can count on</h3><ul><li>Chefs with corporate catering experience</li><li>Ingredients from established brands</li><li>Kitchens and dining areas cleaned and inspected as part of the daily routine</li><li>The same quality and service every working day</li></ul>",
+  "image": "subservice/6a325a573e164dd38c418d0d49eb9cc1.jpg",
+  "projects": 2,
+  "order": 5,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 34,
+ "fields": {
+  "slug": "security-systems",
+  "service": 9,
+  "name": "Security systems",
+  "summary": "Operation and upkeep of cameras, access control and detection equipment.",
+  "description": "<p>We look after the systems that protect people, goods and buildings: access control, metal detectors, baggage scanners, locks, cameras, fire detection and under-vehicle scanning.</p><p>These systems matter most where a guard cannot be everywhere, such as warehouses, distribution centres and sites spread across the country.</p>",
+  "image": "subservice/43e21c2cabd2431e9b83e295e306abb1.jpg",
+  "projects": 4,
+  "order": 80,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 37,
+ "fields": {
+  "slug": "cctv-and-ip-cameras",
+  "service": 10,
+  "name": "CCTV and IP cameras",
+  "summary": "Camera networks for one office or for sites across the country.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 20,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 38,
+ "fields": {
+  "slug": "air-conditioning-systems",
+  "service": 10,
+  "name": "Air-conditioning systems",
+  "summary": "Supply and installation, including energy-saving VRF systems.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 40,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 39,
+ "fields": {
+  "slug": "office-gym-and-kitchen-equipment",
+  "service": 10,
+  "name": "Office, gym and kitchen equipment",
+  "summary": "Furniture, displays, copiers, fitness equipment and commercial kitchens.",
+  "description": "<p>We supply what an office needs to open its doors: furniture, telephone systems, stationery, photocopiers, shredders, projectors and displays.</p><p>We also supply commercial kitchen equipment and fitness equipment, including treadmills, exercise bikes and weights.</p>",
+  "image": "subservice/30f3268585b04ef58d7f4858c8d1ee4c.jpg",
+  "projects": 4,
+  "order": 70,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 40,
+ "fields": {
+  "slug": "power-systems",
+  "service": 10,
+  "name": "Power systems",
+  "summary": "Generators, substations and distribution panels.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 50,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 42,
+ "fields": {
+  "slug": "lights-and-luminaires",
+  "service": 10,
+  "name": "Lights and luminaires",
+  "summary": "Lighting for offices, shops and outdoor areas.",
+  "description": "<p>We supply a wide range of lighting, from economical fixtures to custom-made ones, for commercial and residential projects.</p><p>We help you choose fittings that suit the space and the budget, then supply and install them.</p>",
+  "image": "subservice/0d73f5ef327c4520aff06c93d24a52ae.jpg",
+  "projects": 5,
+  "order": 60,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 44,
+ "fields": {
+  "slug": "construction-and-civil-works",
+  "service": 10,
+  "name": "Construction and civil works",
+  "summary": "Civil works that go with a fit-out or a new building.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 90,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 45,
+ "fields": {
+  "slug": "fire-protection-and-detection",
+  "service": 10,
+  "name": "Fire protection and detection",
+  "summary": "Alarm panels, smoke and heat detectors, and suppression.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 30,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 46,
+ "fields": {
+  "slug": "parking-management",
+  "service": 10,
+  "name": "Parking management",
+  "summary": "Barriers, sensors and guidance for car parks.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 80,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 50,
+ "fields": {
+  "slug": "access-control",
+  "service": 10,
+  "name": "Access control",
+  "summary": "Doors, turnstiles and time attendance, managed from one place.",
+  "description": "<p>Access control decides who can enter, where and when, and keeps a record of it. It prevents entry to restricted areas and gives management a clear picture of movement in the building.</p><h3>What you get</h3><ul><li>Permissions for each person, door and time</li><li>Event reports</li><li>Time attendance</li><li>Integration through a custom API when you need it</li></ul>",
+  "image": "subservice/18bc5436e4944bbb949637fb02544091.jpg",
+  "projects": 3,
+  "order": 10,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 51,
+ "fields": {
+  "slug": "plumbing-design",
+  "service": 8,
+  "name": "Plumbing design",
+  "summary": "Water supply, drainage and fixtures for commercial facilities.",
+  "description": "<p>Our technicians design and commission plumbing systems for commercial facilities. We help whether you are building new or replacing old fixtures and pipework with more efficient ones.</p>",
+  "image": "subservice/3e0dcb269e6344c6836fa4f2089941ae.jpg",
+  "projects": 4,
+  "order": 40,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 52,
+ "fields": {
+  "slug": "ventilation-design",
+  "service": 8,
+  "name": "Ventilation design",
+  "summary": "Fresh air and exhaust systems sized for the way each space is used.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 50,
+  "active": true
+ }
+},
+{
+ "model": "website.subservice",
+ "pk": 53,
+ "fields": {
+  "slug": "building-automation-design",
+  "service": 8,
+  "name": "Building automation design",
+  "summary": "One system to watch and control lighting, air-conditioning, power and security.",
+  "description": "",
+  "image": "",
+  "projects": null,
+  "order": 70,
+  "active": true
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 1,
+ "fields": {
+  "order": 1,
+  "name": "First Step",
+  "text": "<p>VX helps clients maximize efficiency and optimize performance by providing professional space planning and total office furniture solutions that transform workspaces and inspiring people. VX experts employ a comprehensive approach to understand . We manage everything from planning and design to installation and execution.</p>",
+  "image": "",
+  "parent": 15
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 2,
+ "fields": {
+  "order": 1,
+  "name": "Futuristic Approach",
+  "text": "VX helps clients maximize efficiency and optimize performance by providing professional space planning and total office furniture solutions that transform work spaces and inspiring people. VX experts employ a comprehensive approach to understand each client's unique needs, organizational culture and strategic objectives to creates transparent workplaces that facilitate collaborations, productivity and improves workflow efficiency\n\nWe manage everything from planning and design to installation and execution.",
+  "image": "",
+  "parent": 16
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 3,
+ "fields": {
+  "order": 1,
+  "name": "Our Priority",
+  "text": "<p>VX engineers will ensure that your building's high-performance systems are safe for occupants, easy to maintain and cost effectie.&nbsp;</p>\n\n<p>&nbsp;</p>",
+  "image": "",
+  "parent": 17
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 4,
+ "fields": {
+  "order": 1,
+  "name": "First Step",
+  "text": "<p>Our security work includes design, supply and installation of simple cameras to intrusion detection systems with touch-screen controls that open, close and monitor doors in detention facilities.</p>",
+  "image": "",
+  "parent": 23
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 5,
+ "fields": {
+  "order": 1,
+  "name": "Our Priority",
+  "text": "<p>VX Limited can help you set performance benchmarks and develop complex, integrated systems that meet your operational requirements.</p>\n\n<p>We manage every aspect of your facilities to create a safe, compliant environment that increases productivity. We will work with you to develop a comprehensive facility management strategy to achieve your ambitions.&nbsp;</p>",
+  "image": "",
+  "parent": 26
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 6,
+ "fields": {
+  "order": 1,
+  "name": "Ensuring variety, taste, and consistency in every bite",
+  "text": "<p><strong>Why Choose VX Services Limited?</strong></p>\n\n<p><strong>👨</strong><strong>‍</strong><strong>🍳 Expert Chefs with Corporate Catering Experience</strong></p>\n\n<p>Our chefs are highly skilled and experienced in preparing meals that meet the expectations of a professional workforce — from taste and portioning to presentation and timing.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>🛒 Premium Ingredients from Trusted Brands</strong></p>\n\n<p>We source only <strong>top-brand ingredients</strong>, ensuring food safety, freshness, and consistent quality in every dish served.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>🧼 International-Standard Hygiene &amp; Cleaning Practices</strong></p>\n\n<p>We use <strong>imported cleaning chemicals</strong> and <strong>modern equipment</strong> to maintain the highest standards of cleanliness in our kitchens and dining areas. Regular sanitization and inspections are part of our daily routine.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>🤝 Reliable Service, Every Day</strong></p>\n\n<p>With a team dedicated to punctuality, service excellence, and operational efficiency, we ensure that our clients never have to worry about their food and catering needs.</p>\n\n<p>&nbsp;</p>\n\n<p>VX Services Limited is more than just a food provider — we are a dependable partner committed to delivering healthy, tasty, and hygienic meals that energize your workforce and enhance the corporate dining experience.</p>",
+  "image": "",
+  "parent": 33
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 7,
+ "fields": {
+  "order": 1,
+  "name": "24/7 Support and Service",
+  "text": "<p>VX carry all the popular office automation, security and surveillance system like</p>\n\n<ul>\n\t<li>Automatic Access Controll System</li>\n\t<li>Metal Detector,&nbsp;</li>\n\t<li>Baggage Scanner</li>\n\t<li>Locks system</li>\n\t<li>Security Cameras,</li>\n\t<li>Fire Detection and Protection</li>\n\t<li>Under Vehical Scanning System etc.&nbsp; &nbsp; &nbsp;&nbsp;</li>\n</ul>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>",
+  "image": "",
+  "parent": 34
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 8,
+ "fields": {
+  "order": 1,
+  "name": "Our Focus Point",
+  "text": "<p>Our particular focus has been developed of technical expertise, institutional strengthening and innovations. Our wide and versatile solutions help corporate &amp; social&nbsp;Businesses&nbsp;increase productivity, improve management practies and ensure effective networking with customers &amp; employees.&nbsp;</p>",
+  "image": "",
+  "parent": 39
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 9,
+ "fields": {
+  "order": 1,
+  "name": "Our Focus Point",
+  "text": "<p>We are&nbsp;able to offer a variety of solutions to best meet our clients needs. Our business motto is simple: '<em>We have to earn your personal trust and business one job at a time.</em>'&nbsp;</p>",
+  "image": "",
+  "parent": 42
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 10,
+ "fields": {
+  "order": 1,
+  "name": "24/7 Support and Service",
+  "text": "<p>Our service products are easy to install and make the management of any building very simple. The software is intuitive and comes with a range of features that move beyond the basics of locking or unlocking a door.<br>\n<br>\nFollowing are the benefits of having Access Control Service from VX Services Ltd.<br>\n<br>\n- PC based system<br>\n- Event reporting<br>\n- Custom API, based on customer requirement<br>\n- Unlimited user with unlimited door<br>\n- Attendance system<br>\n<br>\nThese are only the key features. Besides we are providing ACS based on the customer needs.</p>",
+  "image": "",
+  "parent": 50
+ }
+},
+{
+ "model": "website.subservicestep",
+ "pk": 11,
+ "fields": {
+  "order": 1,
+  "name": "Our Priority",
+  "text": "<p>VX engineers will ensure that your building's high-performance systems are safe for occupants, easy to maintain and cost effectie.&nbsp;</p>",
+  "image": "",
+  "parent": 51
+ }
+},
+{
+ "model": "website.slider",
+ "pk": 44,
+ "fields": {
+  "title": "Design Consultancy",
+  "image": "slider/e68429757b1a4138b7c66ca21d0da832.jpg",
+  "order": 1,
+  "active": true
+ }
+},
+{
+ "model": "website.slider",
+ "pk": 45,
+ "fields": {
+  "title": "Electro-Mechanical Solution",
+  "image": "slider/f0abd6fd3e9c475189008484ad086eb4.jpg",
+  "order": 2,
+  "active": true
+ }
+},
+{
+ "model": "website.slider",
+ "pk": 46,
+ "fields": {
+  "title": "Smart Building & IoT",
+  "image": "slider/2751b3a3ea6d42aab2db70df98c67876.jpg",
+  "order": 3,
+  "active": true
+ }
+},
+{
+ "model": "website.slider",
+ "pk": 47,
+ "fields": {
+  "title": "Surveillance & Security",
+  "image": "slider/ecda4b68b55c4eb5951b14349445e67d.jpg",
+  "order": 4,
+  "active": true
+ }
+},
+{
+ "model": "website.slider",
+ "pk": 48,
+ "fields": {
+  "title": "Interior Design",
+  "image": "slider/252d38e64be04bae93edf7b75601d406.jpg",
+  "order": 5,
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 1,
+ "fields": {
+  "name": "Grameenphone",
+  "link": "https://www.grameenphone.com/",
+  "image": "client/e1905e09d66046f9b11c138bb9043a87.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 2,
+ "fields": {
+  "name": "3A Group",
+  "link": "http://3agroupbd.com/",
+  "image": "client/15d2b633be9943c1baf31dbd46871d7b.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 3,
+ "fields": {
+  "name": "Akij Group",
+  "link": "https://www.akij.net/",
+  "image": "client/da9b0fc5a77b4ad180a580ee1cda386d.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 4,
+ "fields": {
+  "name": "American Tower",
+  "link": "http://www.americantower.com/index.html",
+  "image": "client/0d99671874c14ae88a82ce63adf4578d.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 5,
+ "fields": {
+  "name": "B&T Group",
+  "link": "https://bandtgroup.net/",
+  "image": "client/8ff8951be9cb434abb95199cac379fc9.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 6,
+ "fields": {
+  "name": "Better Stories",
+  "link": "http://www.betterstoriesfoundation.org/",
+  "image": "client/2500c5e39aa243cda1c113a2e68ec582.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 7,
+ "fields": {
+  "name": "British American Tobacco",
+  "link": "http://www.batbangladesh.com/",
+  "image": "client/c2b9efc2f4d84c4195e0540e1d06ed7c.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 8,
+ "fields": {
+  "name": "City Group",
+  "link": "https://www.citygroup.com.bd/",
+  "image": "client/33a27deca3b24ca69a316fe8a39c2e5a.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 9,
+ "fields": {
+  "name": "DW",
+  "link": "https://www.dw.com",
+  "image": "client/41001a99e6a44b41821606f1fd772130.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 14,
+ "fields": {
+  "name": "Labaid",
+  "link": "http://labaidgroup.com/",
+  "image": "client/8ad9de1fdb0c424996d040bd61d780e9.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 17,
+ "fields": {
+  "name": "Walmart",
+  "link": "https://www.walmart.com/",
+  "image": "client/9969bfaeb0fb4ffeb4f8d2782b28e531.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 24,
+ "fields": {
+  "name": "Transcom Digital",
+  "link": "https://transcomdigital.com/",
+  "image": "client/b1b1d9078bdf4d61be94adda665f032b.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 25,
+ "fields": {
+  "name": "Volumezero Limited",
+  "link": "https://www.volumezeroltd.com/",
+  "image": "client/9cb3a1d37890432b91eeaa2f93774202.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 26,
+ "fields": {
+  "name": "Canadian University of Bangladesh",
+  "link": "http://home.cub.edu.bd",
+  "image": "client/b3f0af8195c64edca5eed85df1f23347.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 27,
+ "fields": {
+  "name": "InnStar",
+  "link": "https://innstarbd.com/",
+  "image": "client/949d34ba01cc40dfbc2f1ed857cbd628.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.client",
+ "pk": 28,
+ "fields": {
+  "name": "Ispahani Islamia Eye Institute and Hospital",
+  "link": "http://www.islamia.org.bd/",
+  "image": "client/1ae9e8414997409dad44265dc627161b.jpg",
+  "active": true
+ }
+},
+{
+ "model": "website.counter",
+ "pk": 3,
+ "fields": {
+  "name": "Total Projects",
+  "number": 67,
+  "active": true
+ }
+},
+{
+ "model": "website.counter",
+ "pk": 4,
+ "fields": {
+  "name": "HAPPY CLIENTS",
+  "number": 18,
+  "active": true
+ }
+},
+{
+ "model": "website.counter",
+ "pk": 5,
+ "fields": {
+  "name": "Complete Project",
+  "number": 27,
+  "active": true
+ }
+},
+{
+ "model": "website.counter",
+ "pk": 6,
+ "fields": {
+  "name": "Processing Project",
+  "number": 40,
+  "active": true
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 1,
+ "fields": {
+  "name": "Building",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 2,
+ "fields": {
+  "name": "Furniture",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 3,
+ "fields": {
+  "name": "Designing",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 6,
+ "fields": {
+  "name": "Maintenance",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 7,
+ "fields": {
+  "name": "Surveillance & Security",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 8,
+ "fields": {
+  "name": "Management",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 9,
+ "fields": {
+  "name": "Access Control System",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 10,
+ "fields": {
+  "name": "CCTV & IP Camera",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 12,
+ "fields": {
+  "name": "Food & Catering Services",
+  "active": false
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 13,
+ "fields": {
+  "name": "Food and catering",
+  "active": true
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 14,
+ "fields": {
+  "name": "Construction",
+  "active": true
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 15,
+ "fields": {
+  "name": "Interiors",
+  "active": true
+ }
+},
+{
+ "model": "website.projectcategory",
+ "pk": 16,
+ "fields": {
+  "name": "Security",
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 49,
+ "fields": {
+  "slug": "innovation-lab",
+  "title": "Innovation Lab",
+  "category": 15,
+  "status": "complete",
+  "cover_image": "project/c72f586d702d49b9a2e52e1dd6fefcdb.jpg",
+  "client_name": "Grameenphone",
+  "location": "GP House, Bashundhara, Dhaka",
+  "year": "2019",
+  "project_leader": "Faiza Ali",
+  "summary": "An open lab at GP House where employees turn ideas into reality.",
+  "figure": "",
+  "figure_label": "",
+  "description": "<p>This open lab gives Grameenphone employees a place to develop ideas in IoT devices, mobile network optimisation and building management. We delivered the complete project.</p>",
+  "order": 50,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 50,
+ "fields": {
+  "slug": "executive-lounge",
+  "title": "Executive Lounge",
+  "category": 15,
+  "status": "complete",
+  "cover_image": "project/06539feffeec44d6b35bce89897398ad.jpg",
+  "client_name": "Grameenphone",
+  "location": "GP House, Bashundhara, Dhaka",
+  "year": "2019",
+  "project_leader": "Faiza Ali",
+  "summary": "A lounge at GP House for Grameenphone’s high-value customers and business meetings.",
+  "figure": "",
+  "figure_label": "",
+  "description": "<p>Grameenphone needed a room for its high-value customers and for business meetings. We designed and built this lounge at GP House with a wall mural, feature lighting and lounge seating.</p>",
+  "order": 10,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 52,
+ "fields": {
+  "slug": "boundary-wall",
+  "title": "Boundary wall",
+  "category": 14,
+  "status": "complete",
+  "cover_image": "project/e7e2d6e989f143558d2c58d47e0651bf.jpg",
+  "client_name": "Ispahani Islamia Eye Institute & Hospital",
+  "location": "Farmgate, Dhaka",
+  "year": "2019",
+  "project_leader": "Muhammad Shafeen Minhaz",
+  "summary": "Designed and built for Ispahani Islamia Eye Institute and Hospital, Farmgate.",
+  "figure": "",
+  "figure_label": "",
+  "description": "<p>We designed and built the hospital’s boundary wall, with display panels set between the brick sections.</p>",
+  "order": 70,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 53,
+ "fields": {
+  "slug": "paxton-access-control",
+  "title": "Nationwide access control",
+  "category": 16,
+  "status": "complete",
+  "cover_image": "project/c86b192b1407487fa0170751f1030789.jpg",
+  "client_name": "Grameenphone",
+  "location": "Across Bangladesh",
+  "year": "2019",
+  "project_leader": "Mozaffar Hossain & Aminullah Majumder",
+  "summary": "Around 230 door controllers and turnstiles for Grameenphone, connected on one system.",
+  "figure": "230",
+  "figure_label": "door controllers live, approximately",
+  "description": "<p>We put Grameenphone’s offices across Bangladesh on one access control system and added turnstiles at the entrance. Around 230 controllers are connected and live, with support available 24/7.</p><h3>Equipment</h3><ul><li>Paxton Net2 Plus door controllers</li><li>HID iCLASS RW400 card readers</li><li>Paxton Net2 software, with reports and real-time events</li><li>Tripod turnstiles</li></ul>",
+  "order": 20,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 54,
+ "fields": {
+  "slug": "gp-1000-bts-cctv",
+  "title": "CCTV for 1,000 BTS sites",
+  "category": 16,
+  "status": "complete",
+  "cover_image": "project/e0a30eadebff4b44a2ffa788f33bc560.jpg",
+  "client_name": "Grameenphone",
+  "location": "Across Bangladesh",
+  "year": "2019",
+  "project_leader": "Mozaffar Hossain, Aminullah Majumder & Nazmul Hasan Rabbi",
+  "summary": "Camera, recording and network equipment at Grameenphone tower sites across the country.",
+  "figure": "1,000",
+  "figure_label": "tower sites with CCTV",
+  "description": "<p>We installed CCTV at 1,000 Grameenphone base station sites across Bangladesh.</p><h3>Equipment</h3><ul><li>Hikvision DS-2CD1101-I dome cameras: 1 MP, infrared up to 30 m, weather-proof (IP67) and vandal-resistant (IK10)</li><li>Hikvision DS-7716/7732NI-K 4K network video recorders</li><li>D-Link DGS-1210 PoE network switches</li></ul>",
+  "order": 30,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 55,
+ "fields": {
+  "slug": "pharmacy",
+  "title": "Hospital pharmacy",
+  "category": 15,
+  "status": "complete",
+  "cover_image": "project/c1daa051f123494fa89e3e4353f6fd62.jpg",
+  "client_name": "Ispahani Islamia Eye Institute & Hospital",
+  "location": "Farmgate, Dhaka",
+  "year": "2019",
+  "project_leader": "Architect Mahboob Hassan",
+  "summary": "Shelving, counter and ceiling for Ispahani Islamia Eye Institute and Hospital.",
+  "figure": "",
+  "figure_label": "",
+  "description": "<p>The pharmacy has wooden display shelves, full-height and wall cabinets in laminated board with adjustable shelving, a decorative counter and an imported mineral board ceiling.</p>",
+  "order": 80,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 56,
+ "fields": {
+  "slug": "optical-shop",
+  "title": "Optical shop",
+  "category": 15,
+  "status": "complete",
+  "cover_image": "project/d9025509519e45cca05e9d91d409ae77.jpg",
+  "client_name": "Ispahani Islamia Eye Institute & Hospital",
+  "location": "Farmgate, Dhaka",
+  "year": "2019",
+  "project_leader": "Architect Mahboob Hassan",
+  "summary": "Shop interior for Ispahani Islamia Eye Institute and Hospital.",
+  "figure": "",
+  "figure_label": "",
+  "description": "<p>We built the optical shop with polished plywood cabinets, tempered glass shelves and a decorative false ceiling, set against a red interior.</p>",
+  "order": 60,
+  "active": true
+ }
+},
+{
+ "model": "website.project",
+ "pk": 67,
+ "fields": {
+  "slug": "gp-house-cafeteria",
+  "title": "GP House Cafeteria",
+  "category": 13,
+  "status": "complete",
+  "cover_image": "",
+  "client_name": "Grameenphone",
+  "location": "GP House, Bashundhara, Dhaka",
+  "year": "2021",
+  "project_leader": "Md. Rashedul Anwar",
+  "summary": "Breakfast, lunch and afternoon snacks for Grameenphone’s head office.",
+  "figure": "1,600",
+  "figure_label": "people served each day",
+  "description": "<p>Every day we serve over 1,600 people across three meals: breakfast, lunch and afternoon snacks.</p><h3>On the menu</h3><ul><li>Corporate lunch menus</li><li>Traditional and homestyle Bangla meals</li><li>Continental and foreign cuisines</li><li>Salad station</li><li>Yogurt and sweets</li><li>Snacks, fast food, juices and hot beverages</li></ul>",
+  "order": 40,
+  "active": true
+ }
+},
+{
+ "model": "website.product",
+ "pk": 1,
+ "fields": {
+  "slug": "ip-cameras",
+  "name": "IP cameras and recorders",
+  "group": "Security",
+  "summary": "See your sites live, and look back when you need to.",
+  "description": "<p>We design the camera layout, install the network and recorders, and keep them working. We have done this at 1,000 tower sites across Bangladesh.</p>",
+  "features": "Dome and bullet cameras for indoor and outdoor use\nInfrared night vision\nNetwork recorders with playback and search\nViewing from a phone or a control room",
+  "uses": "Offices and lobbies\nTelecom and remote sites\nWarehouses\nShops and showrooms",
+  "model_3d": "camera",
+  "image": "",
+  "service": 37,
+  "order": 10,
+  "active": true,
+  "projects": [
+   54
+  ]
+ }
+},
+{
+ "model": "website.product",
+ "pk": 2,
+ "fields": {
+  "slug": "access-control",
+  "name": "Card readers and door controllers",
+  "group": "Security",
+  "summary": "Decide who can open each door, and when.",
+  "description": "<p>Staff use a card at the door, and you manage every door from one screen. The system records each entry, so attendance and event reports come from the same data.</p>",
+  "features": "Permissions by person, door and time\nReal-time events and reports\nTime attendance\nLinks with fire alarm and CCTV",
+  "uses": "Office floors\nServer rooms\nStores and restricted areas\nMulti-site companies",
+  "model_3d": "reader",
+  "image": "",
+  "service": 50,
+  "order": 20,
+  "active": true,
+  "projects": [
+   53
+  ]
+ }
+},
+{
+ "model": "website.product",
+ "pk": 3,
+ "fields": {
+  "slug": "turnstiles",
+  "name": "Turnstiles",
+  "group": "Security",
+  "summary": "One person at a time, at the main entrance.",
+  "description": "<p>A tripod turnstile lets one person through for each valid card. It works with the same access control system as your doors.</p>",
+  "features": "Stainless steel body\nOpens with the staff access card\nConnects to door access control\nEntry records for each person",
+  "uses": "Office lobbies\nFactories\nCanteens",
+  "model_3d": "turnstile",
+  "image": "",
+  "service": 50,
+  "order": 30,
+  "active": true,
+  "projects": [
+   53
+  ]
+ }
+},
+{
+ "model": "website.product",
+ "pk": 4,
+ "fields": {
+  "slug": "fire-detection",
+  "name": "Fire alarm and detection",
+  "group": "Security",
+  "summary": "Early warning on every floor, reported to one panel.",
+  "description": "<p>Detectors on each floor report to a central panel, so your team knows where the alarm is. We design, install and maintain the system.</p>",
+  "features": "Control panel for the whole building\nSmoke and heat detectors\nCall points and sounders\nCan release access-controlled doors in an alarm",
+  "uses": "Offices\nFactories\nHospitals\nHotels and shops",
+  "model_3d": "fire",
+  "image": "",
+  "service": 45,
+  "order": 40,
+  "active": true,
+  "projects": []
+ }
+},
+{
+ "model": "website.product",
+ "pk": 5,
+ "fields": {
+  "slug": "metal-detectors",
+  "name": "Walk-through metal detectors",
+  "group": "Security",
+  "summary": "Quick screening at the entrance.",
+  "description": "<p>People walk through and the detector signals when it finds metal. We help you place it so that queues keep moving.</p>",
+  "features": "Light and sound alert\nAdjustable sensitivity\nVisitor counting on many models",
+  "uses": "Office and factory gates\nHotels\nEvents",
+  "model_3d": "detector",
+  "image": "",
+  "service": 34,
+  "order": 50,
+  "active": true,
+  "projects": []
+ }
+},
+{
+ "model": "website.product",
+ "pk": 6,
+ "fields": {
+  "slug": "baggage-scanners",
+  "name": "Baggage scanners",
+  "group": "Security",
+  "summary": "Check bags and parcels without opening them.",
+  "description": "<p>Bags pass through on a conveyor while an operator checks the X-ray image on screen. We supply, install and maintain the machine.</p>",
+  "features": "X-ray image on a colour screen\nConveyor for bags and parcels\nTunnel sizes for handbags to cartons",
+  "uses": "Head offices\nLogistics and warehouses\nHotels",
+  "model_3d": "scanner",
+  "image": "",
+  "service": 34,
+  "order": 60,
+  "active": true,
+  "projects": []
+ }
+},
+{
+ "model": "website.product",
+ "pk": 7,
+ "fields": {
+  "slug": "lighting",
+  "name": "LED lighting",
+  "group": "Building and workplace",
+  "summary": "The right light for each space and budget.",
+  "description": "<p>We help you choose the fittings, then supply and install them. The range runs from economical fixtures to custom-made ones.</p>",
+  "features": "Downlights, panels and linear lights\nStreet and flood lights\nCustom decorative fixtures",
+  "uses": "Offices\nShops and showrooms\nCar parks and streets",
+  "model_3d": "light",
+  "image": "",
+  "service": 42,
+  "order": 70,
+  "active": true,
+  "projects": [
+   50,
+   49
+  ]
+ }
+},
+{
+ "model": "website.product",
+ "pk": 8,
+ "fields": {
+  "slug": "vrf-air-conditioning",
+  "name": "VRF air-conditioning",
+  "group": "Building and workplace",
+  "summary": "Cool each zone separately from one outdoor system.",
+  "description": "<p>Variable refrigerant flow (VRF) sends only as much refrigerant as each zone needs. That avoids cooling empty rooms, which saves energy.</p>",
+  "features": "Separate control for each zone\nNo large ducts\nAdjusts its output to demand",
+  "uses": "Offices with several floors\nHotels\nHospitals",
+  "model_3d": "vrf",
+  "image": "",
+  "service": 38,
+  "order": 80,
+  "active": true,
+  "projects": []
+ }
+},
+{
+ "model": "website.product",
+ "pk": 9,
+ "fields": {
+  "slug": "generators",
+  "name": "Generators and backup power",
+  "group": "Building and workplace",
+  "summary": "Keep the building running when the grid does not.",
+  "description": "<p>We size the generator to your load, connect it to your distribution panels and maintain it.</p>",
+  "features": "Diesel generators\nAutomatic changeover panels\nSubstation and distribution equipment\nPlanned maintenance",
+  "uses": "Office buildings\nFactories\nHospitals",
+  "model_3d": "generator",
+  "image": "",
+  "service": 40,
+  "order": 90,
+  "active": true,
+  "projects": []
+ }
+},
+{
+ "model": "website.product",
+ "pk": 10,
+ "fields": {
+  "slug": "kitchen-equipment",
+  "name": "Commercial kitchen equipment",
+  "group": "Building and workplace",
+  "summary": "Equip a staff kitchen that can serve hundreds.",
+  "description": "<p>We plan the kitchen layout, then supply and install the equipment. We run cafeterias ourselves, so we know what a busy kitchen needs.</p>",
+  "features": "Cooking ranges and ovens\nExhaust hoods\nRefrigeration\nStainless steel tables and sinks",
+  "uses": "Office cafeterias\nFactory canteens\nRestaurants and hotels",
+  "model_3d": "kitchen",
+  "image": "",
+  "service": 39,
+  "order": 100,
+  "active": true,
+  "projects": [
+   67
+  ]
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 1,
+ "fields": {
+  "project": 49,
+  "image": "projectimage/eacb0fd4253c446f85440d49bb36e3fa.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 2,
+ "fields": {
+  "project": 50,
+  "image": "projectimage/fb4e8a17b28d486eb39a1ad2910c0076.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 3,
+ "fields": {
+  "project": 52,
+  "image": "projectimage/d465899fd9a542f3be6abee0cf97ae16.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 4,
+ "fields": {
+  "project": 53,
+  "image": "projectimage/88415240871f40eaa27b071197ea3b4e.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 5,
+ "fields": {
+  "project": 53,
+  "image": "projectimage/81148308536b4212b3708ce96e4d1a4c.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 6,
+ "fields": {
+  "project": 54,
+  "image": "projectimage/f9e4d1ab4e8a4f568c59605696641f2c.png"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 7,
+ "fields": {
+  "project": 55,
+  "image": "projectimage/12382a22f4d545b386111ad932864cee.jpg"
+ }
+},
+{
+ "model": "website.projectimage",
+ "pk": 8,
+ "fields": {
+  "project": 56,
+  "image": "projectimage/0be0b5b8ef5a45d482ff5d92afba741d.jpg"
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 1,
+ "fields": {
+  "name": "Sheikh Zillur Rahman",
+  "designation": "Chairman",
+  "details": "MBA from IBA, University of Dhaka, and BSc in EEE from KUET. He leads the company’s facility management and engineering work.",
+  "image": "teammember/80ffee21d8874cbe99b35cab79a590ff.jpg",
+  "order": 1,
+  "published": true
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 2,
+ "fields": {
+  "name": "Ashfiqur Rahman",
+  "designation": "Managing Director",
+  "details": "Mechanical engineer from BUET, with a background in electro-mechanical design consultancy and project management.",
+  "image": "teammember/e1231502378d47c8ba391d44313f4d0a.jpg",
+  "order": 2,
+  "published": true
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 3,
+ "fields": {
+  "name": "Mahboob Hassan",
+  "designation": "Director",
+  "details": "Architect from Khulna University. He leads space design, interiors and building design.",
+  "image": "teammember/3f7126643b574a199cce9b83dda3a199.jpg",
+  "order": 4,
+  "published": true
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 4,
+ "fields": {
+  "name": "Md. Rashedul Anwar",
+  "designation": "Director",
+  "details": "Master’s in Finance and Banking from the University of Dhaka. He leads finance, procurement and supply chain.",
+  "image": "teammember/1dd6b036bb25407fbf25834659db72e5.jpg",
+  "order": 6,
+  "published": true
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 5,
+ "fields": {
+  "name": "Mir Mohammad Ahsan Uddin",
+  "designation": "Director",
+  "details": "Mechanical engineer from BUET, focused on engineering design, supervision and project management.",
+  "image": "teammember/1d0841b71241402dae723f67031ddcbf.jpg",
+  "order": 5,
+  "published": true
+ }
+},
+{
+ "model": "website.teammember",
+ "pk": 6,
+ "fields": {
+  "name": "Mozaffar Hossain",
+  "designation": "Director",
+  "details": "MBA from NSU and BSc in EEE from KUET. He leads system development, project implementation and maintenance.",
+  "image": "teammember/a3d8345771424383ac65e4f97922ccc9.jpg",
+  "order": 3,
+  "published": true
+ }
+}
+]

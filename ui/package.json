@@ -1,0 +1,11 @@
+{
+  "name": "vx-website-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "3D models for the VX Services website",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --target=es2020 --outfile=../website/static/site/scene.js"
+  },
+  "devDependencies": { "esbuild": "^0.28.2" },
+  "dependencies": { "three": "^0.188.0" }
+}

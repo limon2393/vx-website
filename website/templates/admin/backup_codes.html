@@ -1,0 +1,5 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}{% endblock %}{% block nav-sidebar %}{% endblock %}
+{% block content %}<div class="vx-card"><p>Two-step login is on. <b>Save these codes now</b>; they are not shown again. If you lose your phone, each code works once.</p>
+<pre>{% for c in codes %}{{ c }}
+{% endfor %}</pre><p><a class="button" href="{{ next }}">I have saved them</a></p></div>{% endblock %}

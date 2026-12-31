@@ -1,0 +1,16 @@
+{% extends 'site/base.html' %}
+{% block title %}Contact us | VX Services Limited{% endblock %}
+{% block content %}
+<div class="wrap page-head"><h1>Contact us</h1><p class="lead">Tell us what you need and where. We will call you to arrange a visit or send a quote.</p></div>
+<div class="wrap duo duo-contact">
+<form class="form" action="{{ route('contact.send') }}" method="post">{{ csrf_input }}
+  <div class="trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  {% macro f(name, label, type='text', auto='', max=100) %}<div class="field"><label for="f-{{ name }}">{{ label }}</label><input id="f-{{ name }}" type="{{ type }}" name="{{ name }}" value="{{ form.data.get(name, about if name == 'subject' else '') }}" maxlength="{{ max }}"{% if auto %} autocomplete="{{ auto }}"{% endif %} required{% if form.errors.get(name) %} aria-invalid="true" aria-describedby="e-{{ name }}"{% endif %}>{% for e in form.errors.get(name, []) %}<p class="err" id="e-{{ name }}">{{ e }}</p>{% endfor %}</div>{% endmacro %}
+  <div class="two">{{ f('name', 'Your name', auto='name') }}{{ f('phone', 'Phone', 'tel', 'tel', 30) }}</div>{{ f('email', 'Email', 'email', 'email', 254) }}{{ f('subject', 'What is it about?', max=150) }}
+  <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="6" maxlength="5000" required>{{ form.data.get('message', '') }}</textarea>{% for e in form.errors.get('message', []) %}<p class="err">{{ e }}</p>{% endfor %}</div>
+  <button class="btn" type="submit">Send message</button>
+</form>
+<div class="reach"><h2>Call</h2><p><a class="tel" href="tel:+8801799887788">+880 1799 887788</a></p><h2>Email</h2><p><a class="link" href="mailto:info@vxlimited.com">info@vxlimited.com</a></p><h2>Visit</h2><p>KA-5/2, Adept NR Complex, 7th floor<br>Bashundhara Road, Dhaka 1229</p></div></div>
+<div class="wrap map"><iframe title="Map showing the VX Services office" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d975.8247806396745!2d90.42416213068927!3d23.81222439388485!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x68a6ee784f55d861!2sVX%20Services%20Limited!5e0!3m2!1sen!2sbd!4v1602312776997!5m2!1sen!2sbd"></iframe></div>
+{% endblock %}
+{% block band %}{% endblock %}

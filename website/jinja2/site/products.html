@@ -1,0 +1,8 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}Products | VX Services Limited{% endblock %}
+{% block description %}Security, building systems and workplace equipment supplied, installed and maintained by VX Services Limited.{% endblock %}
+{% block content %}
+<div class="wrap page-head"><h1>Products</h1><p class="lead">Equipment for safer, better-run buildings. We supply it, install it and maintain it. Open a product to see it in 3D.</p></div>
+{% for name, items in groups %}<section class="wrap block block-tight"><h2 class="group-name">{{ name }}</h2><div class="prods prods-page{{ ' prods-3' if items|length % 3 == 0 }}">{% for p in items %}{{ x.product(p) }}{% endfor %}</div></section>{% endfor %}
+<section class="wrap block also"><h2>Need something else?</h2><p>We also supply office furniture, telephone systems, photocopiers, projectors, displays and fitness equipment. <a class="link" href="{{ route('contact') }}?about=Other%20equipment">Ask for a price</a></p></section>
+{% endblock %}

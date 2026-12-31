@@ -1,0 +1,9 @@
+{% extends 'site/base.html' %}{% import 'site/parts.html' as x with context %}
+{% block title %}About us | VX Services Limited{% endblock %}
+{% block content %}
+<div class="wrap page-head"><h1>About us</h1><p class="lead">VX Services Limited is an integrated facility management company in Dhaka. We bring architects, engineers and service teams together so that a building needs only one partner.</p></div>
+<div class="wrap duo"><div class="duo-pic"><img src="{{ asset('site/about.jpg') }}" alt="Innovation Lab at GP House, designed and built by VX Services"></div><div class="prose"><h2>How we work with you</h2><p>You sign one contract with a single point of responsibility. The designer and the contractor work together from the start and recommend what fits your schedule and budget.</p><p>You also get one management structure, one transparent place to go for information and one service manager. Our multi-skilled team knows your sites, so service stays consistent.</p></div></div>
+<section class="tint"><div class="wrap vmv"><div><h2>Vision</h2><p>Create an environment that adopts modern technology and makes the best use of resources, by offering suitable solutions through a single platform.</p></div><div><h2>Mission</h2><p>Free customers from handling many different parties, with technology, equipment, people and services that keep satisfaction high.</p></div><div><h2>Values</h2><p>Professionalism, respect, integrity, transparency, trust and simplicity.</p></div></div></section>
+{% if team %}<section class="wrap block"><div class="head"><h2>The people who lead VX</h2></div><ul class="team">{% for t in team %}<li>{% if t.image %}<img src="{{ img(t.image) }}" alt="" loading="lazy">{% endif %}<h3>{{ t.name }}</h3><p class="role">{{ t.designation }}</p><p>{{ t.details }}</p></li>{% endfor %}</ul></section>{% endif %}
+<section class="wrap block"><div class="head"><h2>Our clients</h2></div>{{ x.clients(client) }}</section>
+{% endblock %}
